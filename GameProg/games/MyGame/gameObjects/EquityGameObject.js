@@ -19,7 +19,7 @@ class EquityGameObject extends GameObject{
         this.dialogue9 = "Oh, I'd say we were there until a quarter to 10. That's around the time I usually start my nighttime routine, so I excused myself to my room"
         this.dialogue10 = "And did anything else happen the rest of the night? Did you see or hear anything?"
         this.dialogue11 = "I'm afraid not. I was just about to get into bed when I heard Hex's cries... and from there..."
-        this.dialogue12 = "I understand. THank you for your time, ma'am. Rest be assured, I will find out who did this."
+        this.dialogue12 = "I understand. Thank you for your time, ma'am. Rest be assured, I will find out who did this."
         this.dialogue13 = "Thank you, detective... I think I've told you all I can."
         this.dialogue14 = "Right, I'll get back to my investigation."
         this.dialogueArray = [this.dialogue1, this.dialogue2, this.dialogue3, this.dialogue4, this.dialogue5, this.dialogue6, this.dialogue7, 

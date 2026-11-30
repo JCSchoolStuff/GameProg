@@ -6,6 +6,5 @@ class EvidenceButtonGameObject extends GameObject{
         //this.addComponent(new Collider())
         //this.addComponent(new RigidBody())
         //this.addComponent(new EvidenceButtonGameObjectController)
-        //this.transform.scale = new Vector2(1,1)
     }
 }

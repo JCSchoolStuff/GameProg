@@ -3,7 +3,7 @@ class UpdateComponent extends Component {
     speed = 250
 
     fixedUpdate() {
-        if (!Globals.inDialogue) {
+        if (!Globals.inDialogue && !Globals.inInvestigation) {
             if (Input.keysDown.includes("ArrowRight") || Input.keysDown.includes("KeyD"))
                 this.transform.position.x += Time.deltaTime * this.speed
             if (Input.keysDown.includes("ArrowLeft") || Input.keysDown.includes("KeyA"))

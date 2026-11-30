@@ -29,6 +29,9 @@ class InvestigateScene extends Scene{
         this.instantiate(new ShortWallGameObject(), new Vector2(1625,-2822), Math.PI/2)
         this.instantiate(new WallGameObject(), new Vector2(1130,-3316))
         this.instantiate(new FountainGameObject(), new Vector2(0,-2000))
+        this.instantiate(new FountainWaterGameObject(), new Vector2(0,-2000))
+        this.instantiate(new HeirloomGameObject, new Vector2(-120, -1950))
+        this.instantiate(new HeirloomInvestigateAreaGameObject, new Vector2(-190, -1880))
 
 
         //gohn's room
@@ -63,6 +66,7 @@ class InvestigateScene extends Scene{
         this.instantiate(new WallGameObject(), new Vector2(0,-4250))
         this.instantiate(new ShortWallGameObject(), new Vector2(-495,-3810), Math.PI/2)
         this.instantiate(new ShortWallGameObject(), new Vector2(495,-3810), Math.PI/2)
+        this.instantiate(new PedestalGameObject, new Vector2(270, -4100))
             //door wall
         this.instantiate(new DoorWallGameObject(), new Vector2(-280,-3316))
         this.instantiate(new DoorWallGameObject(), new Vector2(280,-3316))
