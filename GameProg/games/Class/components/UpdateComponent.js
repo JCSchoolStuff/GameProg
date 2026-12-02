@@ -26,7 +26,7 @@ class UpdateComponent extends Component {
         if (Input.keysDownThisFrame.includes("Space")){
             instantiate(new LaserGameObject(), this.transform.position.clone())
         }
-        Camera.main.transform.position = this.transform.position.clone()
+        //Camera.main.transform.position = this.transform.position.clone()
         //Camera.main.transform.scale = new Vector2(.7,.7)
         //Camera.main.transform.rotation = 1
     }
