@@ -5,4 +5,5 @@ class Globals{
     static evidenceOn = -1
     static inDialogue = false
     static inInvestigation = false
+    static inMenu = false
 }
