@@ -1,6 +1,6 @@
 class EvidenceBoxGameObject extends GameObject{
     constructor(){
-        super("EvidenceBoxGameObject", [], "default")
+        super("EvidenceBoxGameObject", ["EvidenceMenu"], "UI")
         this.addComponent(new Polygon(), {fillStyle: 'gray', points: Assets.square})
         this.transform.scale = new Vector2(100, 100)
         //this.addComponent(new Collider())

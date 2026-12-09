@@ -1,5 +1,6 @@
 <html>
 
+
 <head>
     <title>Detective Star</title>
     <style>
@@ -38,6 +39,7 @@
     <script src="./components/DialogueHandler.js"></script>
     <script src="./components/LevelController.js"></script>
     <script src="./components/InvestigationHandler.js"></script>
+    <script src="./components/EvidenceMenu.js"></script>
 
     <script src="./gameObjects/MainGameObject.js"></script>
     <script src="./gameObjects/GohnGameObject.js"></script>
@@ -55,14 +57,18 @@
     <script src="./gameObjects/FountainGameObject.js"></script>
     <script src="gameObjects/EvidenceMenuGameObject.js"></script>
     <script src="gameObjects/FountainWaterGameObject.js"></script>
+    <script src="gameObjects/HeirloomGameObject.js"></script>
+    <script src="gameObjects/PedestalGameObject.js"></script>
+    <script src="gameObjects/HeirloomInvestigateAreaGameObject.js"></script>
+    <script src="gameObjects/EvidenceBoxGameObject.js"></script>
 
     <script src="./gameObjects/TitleBackgroundGameObject.js"></script>
     <script src="./gameObjects/TitleTextGameObject.js"></script>
     <script src="./gameObjects/TitleButtonGameObject.js"></script>
-    
+
     <script src="./gameObjects/LevelControllerGameObject.js"></script>
     <script src="./gameObjects/EvidenceButtonGameObject.js"></script>
-    
+
 
     <script src="./scenes/TitleScene.js"></script>
     <script src="./scenes/InvestigateScene.js"></script>
@@ -78,35 +84,35 @@
 
         //collision tests
         let one = new GameObject()
-        one.addComponent(new Polygon(), {points:[
-            new Vector2(0,-1),
-            new Vector2(-1,1),
-            new Vector2(1,1)
-        ]})
+        one.addComponent(new Polygon(), {
+            points: [
+                new Vector2(0, -1),
+                new Vector2(-1, 1),
+                new Vector2(1, 1)
+            ]
+        })
 
         let two = new GameObject()
-        two.addComponent(new Polygon(), {points:[
-            new Vector2(0,-1),
-            new Vector2(-1,1),
-            new Vector2(1,1)
-        ]})
+        two.addComponent(new Polygon(), {
+            points: [
+                new Vector2(0, -1),
+                new Vector2(-1, 1),
+                new Vector2(1, 1)
+            ]
+        })
 
-        console.assert(Collisions.isCollisionPointPolygon(new Vector2(0,0), one))
-        console.assert(Collisions.isCollisionPointPolygon(new Vector2(0,.9999), one))
+        console.assert(Collisions.isCollisionPointPolygon(new Vector2(0, 0), one))
+        console.assert(Collisions.isCollisionPointPolygon(new Vector2(0, .9999), one))
 
-        console.assert(!Collisions.isCollisionPointPolygon(new Vector2(10000,10000), one))
-        console.assert(!Collisions.isCollisionPointPolygon(new Vector2(0,-1.1), one))
-        console.assert(!Collisions.isCollisionPointPolygon(new Vector2(0,-1.0001), one))
+        console.assert(!Collisions.isCollisionPointPolygon(new Vector2(10000, 10000), one))
+        console.assert(!Collisions.isCollisionPointPolygon(new Vector2(0, -1.1), one))
+        console.assert(!Collisions.isCollisionPointPolygon(new Vector2(0, -1.0001), one))
 
         console.assert(Collisions.isCollisionPolygonPolygon(one, two))
-        two.transform.position = new Vector2(1000,400)
+        two.transform.position = new Vector2(1000, 400)
         console.assert(!Collisions.isCollisionPolygonPolygon(one, two))
     </script>
-<script src="gameObjects/HeirloomGameObject.js"></script>
-<script src="gameObjects/PedestalGameObject.js"></script>
-<script src="gameObjects/HeirloomInvestigateAreaGameObject.js"></script>
-<script src="components/EvidenceMenu.js"></script>
-<script src="gameObjects/EvidenceBoxGameObject.js"></script>
+
 </body>
 
 </html>
